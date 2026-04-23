@@ -1,0 +1,46 @@
+table{
+    border: 2;
+    width: 85%;
+}
+#th1
+{
+    width: 20%;
+    color: rgb(43, 226, 144);
+    background-color: blueviolet;
+
+}
+#th2
+{
+    width: 60%;
+    color: rgb(159, 43, 226);
+    background-color: rgb(226, 43, 43);
+
+}#th3
+{
+    width: 20%;
+    color: yellow;
+    background-color: rgb(226, 119, 43);
+
+}
+/******* IMPORTANT - MUST REMOVE THESE BEFORE MAKING EVERY OTHER ROW A DIFFERENT COLOR*/
+/*#col1
+{
+    background-color: aqua;
+}
+#col2
+{
+    background-color: lightcoral;
+}
+#col3
+{
+    background-color: darkgrey;
+}
+*/
+tr:nth-child(even) {
+  background-color: #e11414;
+}
+
+
+tr:nth-child(odd) {
+  background-color: #ffffff;
+}
